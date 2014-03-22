@@ -1,1 +1,4 @@
-Welcome to the DKImageBrowser wiki!
+Check out the [README](https://github.com/dkhamsing/DKImageBrowser) :-)
+
+## Ideas
+- Cocoapod
