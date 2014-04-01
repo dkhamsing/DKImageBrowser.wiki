@@ -3,5 +3,6 @@ Check out the [README](https://github.com/dkhamsing/DKImageBrowser) :-)
 ## Ideas
 - Cocoapod
 - Better screenshot (padding)
-- Video or GIF of control in action
+- Add Screenshot next to video 
 - Better default values
+- Blur option
