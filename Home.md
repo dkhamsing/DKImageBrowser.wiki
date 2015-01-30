@@ -1,4 +1,4 @@
-Check out the [README](https://github.com/dkhamsing/DKImageBrowser) :-)
+Check out the [README](https://github.com/dkhamsing/DKImageBrowser) and the [issues](https://github.com/dkhamsing/DKImageBrowser/issues)
 
 ## Ideas
 - Better screenshot (padding)
@@ -15,4 +15,4 @@ Check out the [README](https://github.com/dkhamsing/DKImageBrowser) :-)
 - Improve automatic scrolling of thumbnails
 - Improve layout
 - Improve unit tests
-- Cocoapod
+- <s>Cocoapod</s>
